@@ -24,7 +24,6 @@ You have **75 repositories** representing multiple business units. This document
   - ✅ Add monetization strategy (DONE)
   - [ ] Complete Phase 1 by Jan 31, 2026
   - [ ] Deploy testnet by Feb 15, 2026
-  - [ ] Launch presale by Mar 15, 2026
 
 #### 2. **Enterprise Unified Platform** ([repo](https://github.com/Garrettc123/enterprise-unified-platform))
 - **Status**: MVP ready
@@ -167,7 +166,6 @@ Create a new organization: `garrettc-enterprises`
 1. **NWU Protocol**
    - [ ] Complete Phase 1 roadmap (assign tasks)
    - [ ] Set up team meetings for daily standup
-   - [ ] Create investor pitch deck
    - [ ] Contact potential enterprise customers
    - **Owner**: You (CTO)
 
@@ -188,7 +186,6 @@ Create a new organization: `garrettc-enterprises`
 4. **Business Documents**
    - ✅ Create monetization strategy
    - ✅ Create business plan
-   - [ ] Create investor pitch deck
    - [ ] Create customer case studies
    - [ ] Create technical RFP responses
    - **Owner**: You + business advisor
@@ -264,16 +261,6 @@ Engineering Metrics:
 - Self-fund with Tier 1 product revenue
 - Reinvest all profits
 - Profitable by Q4 2026
-
-### Venture Path (If Pursuing)
-- Raise $2-5M Series A in Q2 2026
-- Use capital to accelerate hiring
-- Target unicorn status by 2028
-
-### Token Funding (NWU Protocol)
-- Raise $2-5M in presale (Q1 2026)
-- Token becomes currency for entire ecosystem
-- Achieve $1B market cap by 2028
 
 ---
 

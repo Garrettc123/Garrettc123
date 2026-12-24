@@ -47,8 +47,6 @@
 - [ ] Complete Phase 1 development (80% done)
 - [ ] Add comprehensive test suite (80%+ coverage)
 - [ ] Deploy testnet smart contracts
-- [ ] Create investor pitch deck
-- [ ] Set up presale infrastructure
 - [ ] Launch Discord community
 - [ ] Create Twitter/X account
 - **Target**: Ready for testnet launch by Jan 31, 2026
@@ -204,16 +202,6 @@
 - Reinvest all profits
 - Profitable by Q4 2026
 - No dilution, full control
-
-### Venture Path (If Needed)
-- Raise $2-3M Series A in Q2 2026
-- Use for: hiring, marketing, infrastructure
-- Target investors: Sequoia, Andreessen Horowitz, Benchmark
-
-### Token Funding (NWU Protocol)
-- Presale in Q1 2026: Raise $2-5M
-- Public launch in Q2 2026
-- Target market cap: $100M+ by 2028
 
 ---
 
