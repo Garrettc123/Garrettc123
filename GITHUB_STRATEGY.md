@@ -243,7 +243,6 @@ Product Metrics:
 Business Metrics:
 - MRR: Target $250K+ by end of year
 - Enterprise customers: Target 20+
-- Token market cap: Target $100M+
 - Burn rate: Target -$10K/month (profitable)
 
 Engineering Metrics:
